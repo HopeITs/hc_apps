@@ -33,9 +33,9 @@ for name in MICRO RELIEF STUDY; do
 done
 if [ $ready = yes ]; then
     echo "Reading the families (a few minutes the first time)..."
-    php artisan registry:sync || ready=no
+    php artisan registry:sync || ready=failed
     echo "Counting the board figures..."
-    php artisan metrics:refresh || ready=no
+    php artisan metrics:refresh || ready=failed
 fi
 if ! php artisan user:list --director -q; then
     echo; echo "Now your own account for the site."
@@ -46,4 +46,5 @@ fi
 php artisan optimize -q
 echo
 if [ $ready = yes ]; then echo "Done. The site is ready: $(value APP_URL)"
+elif [ $ready = failed ]; then echo "The site opens, but one step above failed. The reason is in storage/logs."
 else echo "The site opens, but without figures. Give '$(value DB_USERNAME)' the SELECT right on the databases marked above, then run this command again."; fi
