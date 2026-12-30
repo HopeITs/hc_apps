@@ -9,15 +9,7 @@
 3. في `.env`: `APP_ENV=production`، `APP_DEBUG=false`، `APP_DATA_NOTICE=real`، `SESSION_SECURE_COOKIE=true`، `PROGRAMS_PUSH=false`، ومعلومات القاعدة، وأسماء قواعد البرامج الثلاثة.
 4. حساب القاعدة يحتاج كل الصلاحيات على قاعدتنا، وحق القراءة فقط (`SELECT`) على قواعد البرامج.
 5. `npm run build` على الجهاز المحلي، ثم رفع `public/build`.
-6. تشغيل:
-
-       php artisan migrate --force
-       php artisan db:seed --force        # البرامج فقط، بلا عائلات ولا حسابات
-       php artisan optimize
-       php artisan registry:sync
-       php artisan metrics:refresh
-       php artisan user:save اسم_المستخدم "الاسم" --role=director
-
+6. `bash tools/first-run.sh`: يسأل عن كلمة مرور القاعدة دون أن يظهرها، يفحص القواعد، ينشئ الجداول، يقرأ البرامج، يحسب الأرقام، ثم ينشئ حساب المديرة. إعادته آمنة.
 7. سطر cron واحد: `* * * * * php artisan schedule:run`. يحدّث السجل كل ساعة، وأرقام اللوحة كل يوم 05:30.
 8. فحص: `/up` يعطي 200، و`/.env` و`/.git/config` لا يفتحان، وحساب `board` لا يفتح `/families`.
 
