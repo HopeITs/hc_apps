@@ -1,0 +1,1 @@
+<x-page :title="__('انتهت الجلسة')" bare><div class="login"><div class="panel"><h1>{{ __('انتهت الجلسة') }}</h1><p>{{ __('افتح الصفحة من جديد ثم أعد المحاولة.') }}</p><a class="quiet go" href="/" style="justify-self:start">{{ __('الصفحة الرئيسية') }}</a></div></div></x-page>

@@ -1,0 +1,1 @@
+<x-page :title="__('محاولات كثيرة')" bare><div class="login"><div class="panel"><h1>{{ __('محاولات كثيرة') }}</h1><p>{{ __('انتظر دقيقة ثم أعد المحاولة.') }}</p><a class="quiet go" href="/" style="justify-self:start">{{ __('الصفحة الرئيسية') }}</a></div></div></x-page>

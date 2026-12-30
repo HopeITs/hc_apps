@@ -1,0 +1,1 @@
+<x-page :title="__('الموقع قيد الصيانة')" bare><div class="login"><div class="panel"><h1>{{ __('الموقع قيد الصيانة') }}</h1><p>{{ __('نرجع خلال دقائق.') }}</p><a class="quiet go" href="/" style="justify-self:start">{{ __('الصفحة الرئيسية') }}</a></div></div></x-page>

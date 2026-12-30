@@ -1,0 +1,1 @@
+<x-page :title="__('لا تملك صلاحية هذه الصفحة')" bare><div class="login"><div class="panel"><h1>{{ __('لا تملك صلاحية هذه الصفحة') }}</h1><p>{{ __('راجع مدير برنامجك إذا كنت تحتاجها.') }}</p><a class="quiet go" href="/" style="justify-self:start">{{ __('الصفحة الرئيسية') }}</a></div></div></x-page>

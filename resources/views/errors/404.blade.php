@@ -1,0 +1,1 @@
+<x-page :title="__('الصفحة غير موجودة')" bare><div class="login"><div class="panel"><h1>{{ __('الصفحة غير موجودة') }}</h1><p>{{ __('ربما تغيّر الرابط.') }}</p><a class="quiet go" href="/" style="justify-self:start">{{ __('الصفحة الرئيسية') }}</a></div></div></x-page>

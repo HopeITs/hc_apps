@@ -1,0 +1,6 @@
+<x-page title="Study Zone" page="study-zone" :data="$data"><div id="v4">
+<div class="head"><div><h1>Study Zone</h1><p>{{ __('من 1 كانون الثاني إلى :day، مقارنة بنفس الفترة من :before', ['day' => $year->day('sz'), 'before' => $year->before()]) }}</p></div><a class="quiet go" href="{{ route('board') }}">{{ __('رجوع إلى لوحة الإدارة') }}</a></div>
+<ul id="szt"></ul>
+<section><h2>{{ __('متى يمتلئ المركز؟') }}</h2><p class="note" style="margin-bottom:16px">{{ __('اختر مركزاً، ثم اضغط على أي ساعة.') }}</p><div class="mbox"><div class="fg"><div><ul class="pick" id="szl"></ul></div><div class="side" id="szo" aria-live="polite"></div></div><div class="hms" style="margin-top:28px"><table class="hm" id="hm"></table></div><p id="hr" aria-live="polite"></p><p class="note">{{ __('الرقم: كم طالباً يدخل وسطياً بهذه الساعة بيوم عمل واحد. عدد المقاعد غير مسجّل بالنظام، فلا نعرف نسبة الامتلاء بعد.') }}</p></div></section>
+<section class="mbox pair"><div><h2>{{ __('من يأتي إلينا؟') }}</h2><div id="szd"></div></div><div><h2>{{ __('قلة تعتمد علينا كل يوم') }}</h2><div class="duo" id="szf"></div><p class="note" style="margin-top:14px">{{ __('الطالب المنتظم: زار المركز 21 يوماً أو أكثر خلال الفترة.') }}</p></div></section>
+</div></x-page>

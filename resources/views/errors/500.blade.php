@@ -1,0 +1,1 @@
+<x-page :title="__('حدث خطأ')" bare><div class="login"><div class="panel"><h1>{{ __('حدث خطأ') }}</h1><p>{{ __('لم يُحفظ آخر إجراء. أعد المحاولة بعد قليل.') }}</p><a class="quiet go" href="/" style="justify-self:start">{{ __('الصفحة الرئيسية') }}</a></div></div></x-page>
